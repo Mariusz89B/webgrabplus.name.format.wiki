@@ -1,1 +1,0 @@
-This application creates a list of alternative channel display-names from Webgrab+ Config file, for a better recognition with playlists. 
